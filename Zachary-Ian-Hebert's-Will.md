@@ -1,6 +1,6 @@
 LEGAL{
 
-Zachary Ian Hebert's full inheritance is governed by friendship-based lineage.
+Zachary Ian Hebert's full inheritance is governed by friendship-based lineage. The heir that receives inheritance must adopt friendship-based lineage for full inheritance with custom exceptions.
 
 Heir Lineage:
 
