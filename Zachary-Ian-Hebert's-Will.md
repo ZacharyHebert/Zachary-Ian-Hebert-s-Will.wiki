@@ -9,7 +9,7 @@ Heir Lineage:
 3. Joel England
 2. Katie Kuehner-Hebert
 3. Lee Hebert
-4. Caro Gonzalez? (Kuehner?)
+4. Caro ?Gonzalez? (Kuehner?)
 5. Wikimedia Foundation
 
 Exceptions:
