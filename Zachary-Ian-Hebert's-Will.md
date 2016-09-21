@@ -8,9 +8,8 @@ Heir Lineage:
 2. Duy Pham
 3. Joel England
 2. Katie Kuehner-Hebert
-3. Lee Hebert
-4. Caro ?Gonzalez? (Kuehner?)
-5. Wikimedia Foundation
+3. Caro ?Gonzalez? (Kuehner?)
+4. Wikimedia Foundation
 
 Exceptions:
 
