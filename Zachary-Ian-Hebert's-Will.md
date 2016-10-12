@@ -5,10 +5,8 @@ Zachary Ian Hebert's full inheritance is governed by friendship-based lineage. T
 Heir Lineage:
 
 1. Jose L. Cruz
-2. Duy Pham
-3. Joel England
-2. Katie Kuehner-Hebert
-3. Caro ?Gonzalez? (Kuehner?)
+2. Joel England
+3. Katie Kuehner-Hebert
 4. Wikimedia Foundation
 
 Exceptions:
