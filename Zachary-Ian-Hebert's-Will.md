@@ -5,8 +5,8 @@ Zachary Ian Hebert's full inheritance is governed by friendship-based lineage. T
 Heir Lineage:
 
 1. Jose L. Cruz
+2. Allie "Riddle"
 2. Joel England
-3. Katie Kuehner-Hebert
 4. Wikimedia Foundation
 
 Exceptions:
